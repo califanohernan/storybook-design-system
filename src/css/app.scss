@@ -1,1 +1,30 @@
 // app global css in SCSS form
+// ============================================
+// Storybook Design System - Global Styles
+// ============================================
+
+// --- Google Fonts ---
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&display=swap');
+
+// --- Base Typography ---
+* {
+  font-family: 'Open Sans', sans-serif;
+}
+
+.q-btn--standard {
+  box-shadow: none !important;
+  filter: none !important;
+}
+
+.q-btn {
+  box-shadow: none !important;
+  
+  &::before {
+    box-shadow: none !important;
+  }
+  
+  &::after {
+    box-shadow: none !important;
+  }
+}
+
